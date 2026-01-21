@@ -2,5 +2,5 @@ Name: Obot Utibeabasi
 Matric Number: 23CG034105
 Machine Learning Algorithm Used: Random Forest Regressor
 Model Persistence Method: Pickle (.pkl)
-Live Hosted URL: https://houseprice-project-awa-emmanuel.onrender.com/
+Live Hosted URL: https://houseprice-project-obot-utibeabasi.onrender.com/
 GitHub Repository Link: https://github.com/Saint-024/HousePrice_Project_obot_utibeabasi_23cg034105
